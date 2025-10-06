@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>African Food Platform</title>
+  <style>
+      * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background-image: url("ddd.jpg");
+      background-size: cover;
+      color: #3d3939;
+      padding: 20px;
+    }
+
+    .navbar {
+  background-color: #432511;
+  color: #d3cccc;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+}
+.navbar .nav-links li {
+  margin-left: 20px;
+}
+.navbar .nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar .nav-links a:hover {
+  text-decoration: underline;
+}
+
+    header {
+      text-align: center;
+      background-color: rgba(198, 189, 189, 0.9);
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #111213;
+    }
+
+    #menu h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: #1a1a1a;
+      margin-bottom: 30px;
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .menu-items {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .menu-item {
+      display: flex;
+      background-color: rgba(255, 255, 255, 0.95);
+      width: 90%;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.02);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .menu-item img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .menu-item-content {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .menu-item h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .menu-item p {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .order-now {
+      width: fit-content;
+      padding: 10px 20px;
+      background-color: #e67e22;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      align-self: flex-start;
+    }
+
+    .order-now:hover {
+      background-color: #cf711f;
+    }
+
+    @media (max-width: 768px) {
+      .menu-item {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .menu-item img {
+        width: 100%;
+        height: 200px;
+      }
+
+      .order-now {
+        align-self: stretch;
+        text-align: center;
+      }
+    }
+
+ #order-form {
+      margin-top: 20px;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    #order-form label {
+      display: block;
+      margin-bottom: 10px;
+    }
+    #order-form input[type="number"], #order-form input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+    }
+    #order-form button[type="submit"] {
+      background-color: #4CAF50;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #order-form button[type="submit"]:hover {
+      background-color: #3e8e41;
+    }
+    #error-message {
+      color: red;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+    #order-summary {
+      margin-top: 20px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Aficood</div>
+    <ul class="nav-links">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="index.html">Menu</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="menu">
+      <div class="menu-items">
+        <h2>Cuisine Menu </h2>
+        <div class="menu-item">
+          <img src="ndole.jpg" alt="Ndolé (Bitter Leaf Stew)">
+          <div class="menu-item-content">
+          <h3>Ndolé (Bitter Leaf Stew)</h3>
+          <p>A bitter leaf stew made with Ndolé leaves, meat or fish, and spices.</p>
+          <p>Price: 3000cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="poulet-dg.jpg" alt="Poulet DG (Chicken in Peanut Sauce)">
+          <div class="menu-item-content">
+          <h3>Poulet DG (Chicken in Peanut Sauce)</h3>
+          <p>A popular dish made with chicken cooked in peanut sauce with plantains.</p>
+          <p>Price: 4000cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="kachumbari.jpg" alt="Kachumbari (Fresh Salad)">
+          <div class="menu-item-content">
+          <h3>Kachumbari (Fresh Salad)</h3>
+          <p>A fresh salad of tomatoes, onions, and sometimes peppers, dressed with salt, pepper, and oil.</p>
+          <p>Price: 2500cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="soya.jpg" alt="Soya (Grilled Meat Skewers)">
+          <div class="menu-item-content">
+          <h3>Soya (Grilled Meat Skewers)</h3>
+          <p>Grilled meat skewers, often made with beef, chicken, or goat meat.</p>
+          <p>Price: 3000cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="achu-soup.jpg" alt="Achu Soup (Cocoyam Soup)">
+          <div class="menu-item-content">
+          <h3>Achu Soup (Cocoyam Soup)</h3>
+          <p>A hearty soup made with cocoyam (taro) and often served with vegetables and meat or fish.</p>
+          <p>Price: 3500cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="eru.jpg" alt="Eru (Vegetable Soup)">
+          <div class="menu-item-content">
+          <h3>Eru (Vegetable Soup)</h3>
+          <p>A vegetable soup made with eru leaves, often served with fufu or other staples.</p>
+          <p>Price: 1500cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="miondo.jpg" alt="Miondo (Cassava Sticks)">
+          <div class="menu-item-content">
+          <h3>Miondo (Cassava Sticks)</h3>
+          <p>Cassava sticks, often served as a side dish or snack.</p>
+          <p>Price: 1500cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="koki.jpg" alt="Koki (Bean Cake)">
+          <div class="menu-item-content">
+          <h3>Koki (Bean Cake)</h3>
+          <p>A bean cake made with black-eyed beans, onions, and spices.</p>
+          <p>Price: 1000cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="mbongo-o-ti.jpg" alt="Mbongo'o Ti (Black Pepper Stew)">
+          <div class="menu-item-content">
+          <h3>Mbongo'o Ti (Black Pepper Stew)</h3>
+          <p>A black pepper stew made with meat or fish and a blend of spices.</p>
+          <p>Price: 2500cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+        <div class="menu-item">
+          <img src="fufu.jpg" alt="Fufu (Boiled and Pounded Cassava)">
+          <div class="menu-item-content">
+          <h3>Corn fufu and kati kati (Boiled cornmeal with vegetable soup and chicken)</h3>
+          <p>A staple dish of boiled cornmeal, knead, shape, serve with vegetable soup and chicken.</p>
+          <p>Price: 1500cfa</p>
+          <button class="order-now">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+     <form id="order-form" style="display: none;">
+         <label for="name">Name:</label>
+      <input type="text" id="name" required>
+      <label for="address">Address:</label>
+      <input type="text" id="address" name="address" placeholder="Enter your address" required>
+      <label for="num-plates">Number of Plates:</label>
+      <input type="number" id="num-plates" required>
+      <label for="customer-email">Email:</label>
+      <input type="email" id="customer-email" required>
+      <button type="submit">Submit Order</button>
+      <div id="error-message"></div>
+      <div id="order-summary"></div>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

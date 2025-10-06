@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>African Food Platform</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background: url('https://images.unsplash.com/photo-1604908177222-6242f0535c59?auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed;
+      background-size: cover;
+      background-color: #333;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #2c3e50;
+    }
+
+    #menu h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: #1a1a1a;
+      margin-bottom: 30px;
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    .menu-items {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .menu-item {
+      display: flex;
+      background-color: rgba(255, 255, 255, 0.95);
+      width: 90%;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.02);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+    }
+
+    .menu-item img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .menu-item-content {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .menu-item h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .menu-item p {
+      font-size: 1rem;
+      margin-bottom: 10px;
+    }
+
+    .order-now {
+      width: fit-content;
+      padding: 10px 20px;
+      background-color: #e67e22;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      align-self: flex-start;
+    }
+
+    .order-now:hover {
+      background-color: #cf711f;
+    }
+
+    @media (max-width: 768px) {
+      .menu-item {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .menu-item img {
+        width: 100%;
+        height: 200px;
+      }
+
+      .order-now {
+        align-self: stretch;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>African Food Platform</h1>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2>Cameroonian Cuisine Menu</h2>
+      <div class="menu-items">
+
+        <!-- Example Dish -->
+        <div class="menu-item">
+          <img src="https://www.africanbites.com/wp-content/uploads/2017/01/IMG_0721.jpg" alt="Ndolé">
+          <div class="menu-item-content">
+            <h3>Ndolé (Bitter Leaf Stew)</h3>
+            <p>A bitter leaf stew made with Ndolé leaves, meat or fish, and spices.</p>
+            <p>Price: 3000cfa</p>
+            <button class="order-now">Order Now</button>
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <img src="https://www.africanfoodnetwork.com/wp-content/uploads/2023/06/poulet-dg.jpg" alt="Poulet DG">
+          <div class="menu-item-content">
+            <h3>Poulet DG (Chicken in Peanut Sauce)</h3>
+            <p>A popular dish made with chicken cooked in peanut sauce with plantains.</p>
+            <p>Price: 4000cfa</p>
+            <button class="order-now">Order Now</button>
+          </div>
+        </div>
+
+        <div class="menu-item">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Kachumbari.jpg/800px-Kachumbari.jpg" alt="Kachumbari">
+          <div class="menu-item-content">
+            <h3>Kachumbari (Fresh Salad)</h3>
+            <p>A fresh salad of tomatoes, onions, and sometimes peppers, dressed with salt, pepper, and oil.</p>
+            <p>Price: 2500cfa</p>
+            <button class="order-now">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Add more menu-item blocks here if you want -->
+
+      </div>
+    </section>
+  </main>
+</body>
+</html>
